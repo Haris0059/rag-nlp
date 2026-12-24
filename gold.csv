@@ -1,0 +1,12 @@
+qid,question,gold_answer,type
+Q1,How many carbohydrates does Mikado have?,62.7 g per 100 g,lookup
+Q2,Da li Plazma Kocka sadrži lješnike?,"Da, sadrži lješnike (0,6%)",lookup
+Q3,How much sugar does Damla have?,67 g per 100 g,lookup
+Q4,Kolika je neto količina Dorina Riža čokolade?,220 g,lookup
+Q5,"Which has fewer calories, Mikado or Dorina Riža?",Mikado: 515 kcal per 100 g (Dorina Riža: 545 kcal),compare
+Q6,"Koji Frondi ima više proteina, Vanilija ili Nougat?","Frondi Vanilija: 4,1 g na 100 g (Nougat: 3,5 g)",compare
+Q7,"Which has more salt, Plazma Kocka or Plazma Rolsi?",Plazma Kocka: 0.97 g per 100 g (Plazma Rolsi: 0.34 g),compare
+Q8,Which drinks have less than 5 g of sugar per 100 ml?,Only Voćne kapi Pomorandža: 3.9 g (Sarajevski kiseljak Narančada has 7.1 g),filter
+Q9,Koji proizvodi imaju manje od 100 kcal na 100 g ili 100 ml?,Voćne kapi Pomorandža (16 kcal) i Sarajevski kiseljak Narančada (31 kcal),filter
+Q10,How much does Dorina cost?,I don't know: the price is not on the label,unanswerable
+Q11,Koliko vitamina C ima Mikado?,Ne znam: vitamin C nije naveden na etiketi,unanswerable
