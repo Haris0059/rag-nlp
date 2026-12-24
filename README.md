@@ -32,11 +32,11 @@ You can't push to `main`. Haris merges all pull requests.
 |---|---|---|
 | Haris | Team lead, gold questions, report, merging | 0, 10, 11 |
 | Lana | Photos and extraction | 1, 2 |
-| Kerim | Clean rows, check numbers against the packages | 2, 3 |
+| Kerim Hodžić | Clean rows, check numbers against the packages | 2, 3 |
 | Fadil | Search index, chunking, retrieval | 4 (index), 5, 6 |
 | Abdurrahman | SQL table, exact queries, routing | 4 (SQL), 7 |
 | Mirza | `answer()` and the app | 8, 9 |
-| Kurić | Gold questions, scoring, error causes | 10 |
+| Kerim Kurić | Inspector: gold questions with Haris, scoring, error causes | 10 |
 
 Everyone also writes the ✍ "Our decision and why" cell for their own stage.
 
@@ -54,4 +54,4 @@ Everyone also writes the ✍ "Our decision and why" cell for their own stage.
 - **Change only your own cells**, so pull requests don't conflict.
 - **Never commit API keys.** This repo is public.
 - **Need something from someone?** Open an issue and tag them.
-- **Haris and Kurić:** don't read the outputs in stage 2 until `gold.csv` is saved.
+- **Haris and Kerim Kurić:** don't read the outputs in stage 2 until `gold.csv` is saved.

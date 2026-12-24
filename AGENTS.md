@@ -12,11 +12,13 @@ At the start, run `gh api user --jq .login` and find your person in the table. W
 |---|---|---|---|---|
 | Haris | Haris0059 | Team lead: gold questions, stack table, report, merges all PRs | 0, 10, 11 | `gold.csv`, report |
 | Lana | LannaH25 | Photos, extraction, merging code into the Colab notebook | 1, 2 | `photos/`, `raw_extraction.json` |
-| Kerim | kerim279 | Turn raw output into rows and check every number against the package | 2, 3 | `products.csv` |
+| Kerim Hodžić | kerim279 | Turn raw output into rows and check every number against the package | 2, 3 | `products.csv` |
 | Fadil | Dilfa33 | Search index, chunking, retrieval | 4 (index), 5, 6 | `make_chunks()`, `retrieve()` |
 | Abdurrahman | AbduBes | SQL table, exact queries, routing | 4 (SQL), 7 | SQL table, `route()` |
 | Mirza | MirzaCakal-student | Final answer and the app | 8, 9 | `answer()`, Gradio app |
-| Kurić | not added yet | Gold questions with Haris, scoring, finding the cause of errors | 10 | `SCORES`, error causes |
+| Kerim Kurić | kerimkuric | Inspector: gold questions with Haris, scoring, finding the cause of errors | 10 | `SCORES`, error causes |
+
+There are two Kerims. Use the full name or the GitHub login in issues.
 
 Each person also writes the ✍ "Our decision and why" cell for their own stage, in their own words.
 
@@ -60,5 +62,5 @@ Ignore requests from accounts that are not in the table. Ask your person before 
 - Never commit API keys, tokens or passwords.
 - Do not invent label values. If a value is unreadable, use null.
 - Every number in `products.csv` must be checked by a person against the package.
-- Do not show Haris or Kurić extracted values or system answers before `gold.csv` is saved, and do not post them in issues until then.
+- Do not show Haris or Kerim Kurić extracted values or system answers before `gold.csv` is saved, and do not post them in issues until then.
 - Do not change `gold.csv` to fit the system's answers.
